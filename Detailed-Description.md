@@ -6,11 +6,11 @@
 
 MorphologicalDisambiguator provides Turkish morphological disambiguation. There are possible disambiguation techniques. Depending on the technique used, disambiguator can be instantiated as follows:
 
-* Using `RootFirstDisambiguation`, the one that chooses only the root amongst the existant analyses
+* Using `RootFirstDisambiguation`, the one that chooses only the root amongst the given analyses
 
         MorphologicalDisambiguator morphologicalDisambiguator = new RootFirstDisambiguation();
 
-* Using `LongestRootFirstDisambiguation`, the one that chooses the root that is the most frequently used amongst the analyses
+* Using `LongestRootFirstDisambiguation`, the one that chooses the root that is the most frequently used amongst the given analyses
 
         MorphologicalDisambiguator morphologicalDisambiguator = new LongestRootFirstDisambiguation();
 
